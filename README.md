@@ -49,7 +49,7 @@ LOD와 조회 범위를 함께 바꾼 초기 기록에서는 dropped frame이 11
 - SDD로 진행한 MVP 개발 경험을 테코톡에서 발표했습니다.
 
 ### 크몽 · 데이터 수집 자동화 서비스 개발·운영
-<sub>2022.06 ~ 2022.11 · Python · JavaScript · pandas · Selenium · BeautifulSoup</sub>
+<sub>2022.06 ~ 2022.12 · Python · JavaScript · pandas · Selenium · BeautifulSoup</sub>
 
 [서비스 주소](https://kmong.com/gig/368592)
 
