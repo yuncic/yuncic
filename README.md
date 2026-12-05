@@ -14,7 +14,7 @@
 
 ## Featured Project
 
-### 주차의 민족
+### [주차의 민족](https://github.com/woowacourse-teams/2026-jumin)
 
 **목적지 주변 주차장을 탐색하고 추천받는 모바일 웹 서비스**  
 <sub>2026.08 ~ · React · TypeScript · TanStack Query · Naver Maps SDK · Webpack</sub>
